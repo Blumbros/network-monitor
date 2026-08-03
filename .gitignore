@@ -1,0 +1,17 @@
+# Email credentials and secrets
+.msmtprc
+*.secret
+*.env
+
+# Network captures
+*.pcap
+*.pcapng
+
+# Generated reports
+reports/
+report_*.txt
+
+# Backup files
+*.backup
+*.save
+*~
