@@ -1,13 +1,13 @@
 #!/bin/bash
 
-project_dir="/home/hellaplayer/network-monitor"
+project_dir="/home/*********/network-monitor"
 log_dir="$project_dir/logs"
 log_file="$log_dir/network-monitor.log"
 report_dir="$project_dir/reports"
 known_devices_file="$project_dir/known_devices.txt"
-recipient_email="gmail.com"
+recipient_email="********gmail.com"
 device_warning_file="/tmp/network_monitor_device_warning"
-interface="wlp0s20f3"
+interface="**********"
 packet_limit=100
 packet_threshold=50
 dns_threshold=20

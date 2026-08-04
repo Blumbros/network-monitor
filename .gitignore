@@ -16,7 +16,7 @@ logs/
 
 # Local data
 known_devices.txt
-
+network_monitor.sh
 # Backup files
 *.backup
 *.save
