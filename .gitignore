@@ -11,7 +11,14 @@
 reports/
 report_*.txt
 
+# Logs
+logs/
+
+# Local data
+known_devices.txt
+
 # Backup files
 *.backup
 *.save
+*.swp
 *~

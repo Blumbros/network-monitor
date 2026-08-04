@@ -1,0 +1,15 @@
+[Unit]
+Description=Network Monitor
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+ExecStart=/bin/bash /home/YOUR_USERNAME/network-monitor/network_monitor.sh
+WorkingDirectory=/home/YOUR_USERNAME/network-monitor
+Restart=always
+RestartSec=10
+User=root
+
+[Install]
+WantedBy=multi-user.target
