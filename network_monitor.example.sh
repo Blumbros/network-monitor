@@ -213,6 +213,7 @@ cleanup_old_files()
  -mtime +"$retention_days" \
  -delete
 find /tmp \
+ -maxdepth 1 \
  -type f \
  -name "capture_*.pcapng" \
  -mtime +"$retention_days" \
